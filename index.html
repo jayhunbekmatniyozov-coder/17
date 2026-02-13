@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phil Foden Profile</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+/* CARD */
+.card{
+    width:420px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(20px);
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 25px 60px rgba(0,0,0,0.6);
+    color:white;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+}
+
+/* TOP IMAGE */
+.top{
+    position:relative;
+    text-align:center;
+    padding:40px 20px 20px;
+}
+
+.top img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    border:5px solid #00f2ff;
+    object-fit:cover;
+    box-shadow:0 0 25px #00f2ff;
+}
+
+.name{
+    margin-top:15px;
+    font-size:26px;
+    font-weight:600;
+}
+
+.position{
+    font-size:14px;
+    opacity:0.8;
+    margin-top:5px;
+}
+
+.club{
+    font-size:14px;
+    color:#00f2ff;
+    margin-top:5px;
+}
+
+/* INFO */
+.info{
+    padding:20px 30px;
+    font-size:14px;
+    opacity:0.9;
+    line-height:1.6;
+}
+
+/* BUTTONS */
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    padding-bottom:20px;
+}
+
+button{
+    padding:10px 25px;
+    border-radius:30px;
+    border:none;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.message{
+    background:#00f2ff;
+    color:#000;
+}
+
+.follow{
+    background:transparent;
+    border:2px solid #00f2ff;
+    color:#00f2ff;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+/* STATS */
+.stats{
+    padding:20px 30px 30px;
+}
+
+.stat{
+    margin-bottom:15px;
+}
+
+.stat span{
+    display:flex;
+    justify-content:space-between;
+    font-size:13px;
+    margin-bottom:5px;
+}
+
+.bar{
+    width:100%;
+    height:8px;
+    background:rgba(255,255,255,0.1);
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.fill{
+    height:100%;
+    background:#00f2ff;
+    border-radius:10px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+
+    <div class="top">
+        <img src="https://i2-prod.manchestereveningnews.co.uk/article32830702.ece/ALTERNATES/s1200f/0_GettyImages-2245298399.jpg" alt="Phil Foden">
+        <div class="name">Phil Foden</div>
+        <div class="position">Attacking Midfielder / Winger</div>
+        <div class="club">Manchester City • England</div>
+    </div>
+
+    <div class="info">
+        Phil Foden is one of the most talented young footballers in the world.
+        Known for his incredible dribbling, vision, shooting ability and creativity.
+        A key player for Manchester City and the England national team.
+    </div>
+
+    <div class="buttons">
+        <button class="message">Message</button>
+        <button class="follow">Follow</button>
+    </div>
+
+    <div class="stats">
+
+        <div class="stat">
+            <span><p>Shoot</p><p>88</p></span>
+            <div class="bar"><div class="fill" style="width:88%"></div></div>
+        </div>
+
+        <div class="stat">
+            <span><p>Pass</p><p>85</p></span>
+            <div class="bar"><div class="fill" style="width:85%"></div></div>
+        </div>
+
+        <div class="stat">
+            <span><p>Dribble</p><p>92</p></span>
+            <div class="bar"><div class="fill" style="width:92%"></div></div>
+        </div>
+
+        <div class="stat">
+            <span><p>Speed</p><p>87</p></span>
+            <div class="bar"><div class="fill" style="width:87%"></div></div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
